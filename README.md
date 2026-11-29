@@ -31,4 +31,6 @@ Write pure Markdown. The first H1 supplies the title. A `YYYY-MM-DD-` filename p
 
 Use the [example](example/) as a starting point. Run `raco test test` and `raco setup --check-pkg-deps postly` from a linked source checkout to verify the build.
 
+The product homepage links to a [live example blog](https://postly.jrtx.site/demo/). Its source is in `example/demo`. After changing the demo, use `raco postly build example/demo --out /path/to/fresh-demo` and replace `docs/demo` with the result. CI checks that the published files match a fresh build.
+
 MIT · [License](LICENSE)

@@ -40,3 +40,7 @@ jobs:
           test -s "$RUNNER_TEMP/postly-leading/index.html"
           test -s "$RUNNER_TEMP/postly-trailing/static/style.css"
           diff -r "$RUNNER_TEMP/postly-leading" "$RUNNER_TEMP/postly-trailing"
+      - name: Verify the published demo build
+        run: |
+          raco postly build example/demo --out "$RUNNER_TEMP/postly-demo"
+          diff -r docs/demo "$RUNNER_TEMP/postly-demo"

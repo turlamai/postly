@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="light dark"><title>从一篇笔记到一篇网页</title><link rel="stylesheet" href="/demo/static/style.css"><link rel="alternate" type="application/rss+xml" title="Postly · Example blog" href="/demo/feed.xml"></head><body><header class="site-header"><nav class="site-nav"><a class="site-title" href="/demo/">Postly · Example blog</a><a href="/demo/blog/">文章 / Posts</a><a href="/demo/feed.xml">RSS</a><a href="https://postly.jrtx.site/">Postly</a></nav></header><main><article><header class="post-header"><p class="post-date">2026-11-24</p><h1 class="post-title">从一篇笔记到一篇网页</h1></header>
+<h1 id="从一篇笔记到一篇网页">从一篇笔记到一篇网页</h1>
+<p>这篇示例从一份纯 Markdown 文件构建而来。文件名提供日期和永久链接，正文中的一级标题成为页面标题。可以把文章的网址分享给别人，也可以通过 RSS 订阅这个示例站。</p>
+<div class="figure"><img src="/demo/assets/publishing-flow.png" alt="从 Markdown 文件经 Postly 生成 HTML 网页" />
+ <p class="caption">从 Markdown 文件经 Postly 生成 HTML 网页</p></div>
+<h2 id="在本机试一次">在本机试一次</h2>
+<p>将笔记放进站点目录的 <code>blog/</code>，例如 <code>blog/2026-11-24-from-note-to-site.md</code>。把准备公开的图片放进 <code>assets/</code>，在 Markdown 中用 <code>![](/assets/publishing-flow.png)</code> 引用。</p>
+<p>安装 Postly 后，在终端执行： <code>sh
+raco postly build ./site --out ./public</code></p>
+<p><code>public/</code> 里的 HTML、样式、图片和 RSS 可以部署到你选择的静态站点。用 Obsidian 写作时，也可以通过插件把选中的笔记和图片提交到 GitHub 内容分支。</p>
+<h2 id="from-note-to-web-page">From note to web page</h2>
+<p>This page was built from plain Markdown. The filename supplies the date and permalink, and the first heading supplies the title. Put posts in <code>blog/</code>, put images you want to publish in <code>assets/</code>, and build the site with the command above. The output includes the article, its image and an RSS feed.</p>
+<p><a href="https://github.com/turlamai/postly/blob/main/example/demo/blog/2026-11-24-from-note-to-site.md">查看这篇文章的 Markdown 源文件 / View the Markdown source</a></p></article></main><footer class="site-footer"><p>© Postly · Example blog · <a href="/demo/feed.xml">RSS</a></p></footer></body></html>
