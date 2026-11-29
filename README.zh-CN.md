@@ -31,4 +31,6 @@ site/
 
 可从[示例](example/)开始。将源码目录链接安装后，运行 `raco test test` 和 `raco setup --check-pkg-deps postly` 验证构建。
 
+产品主页链接到[在线示例博客](https://postly.jrtx.site/demo/)，源文件位于 `example/demo`。更新示例后，运行 `raco postly build example/demo --out /path/to/fresh-demo`，用新产物替换 `docs/demo`。CI 会检查发布文件与新构建是否一致。
+
 MIT · [许可证](LICENSE)

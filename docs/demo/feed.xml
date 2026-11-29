@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+<title>Postly · Example blog</title>
+<link>https://postly.jrtx.site/demo/</link>
+<description>Postly · Example blog</description>
+<language>zh-cn</language>
+<item>
+<title>从一篇笔记到一篇网页</title>
+<link>https://postly.jrtx.site/demo/blog/2026/11/24/from-note-to-site/</link>
+<pubDate>Tue, 24 Nov 2026 12:00:00 +0800</pubDate>
+<guid>https://postly.jrtx.site/demo/blog/2026/11/24/from-note-to-site/</guid>
+<description>from-note-to-site</description>
+</item>
+</channel>
+</rss>

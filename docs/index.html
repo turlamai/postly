@@ -1,5 +1,15 @@
 <!doctype html>
-<html lang="zh-CN" data-kit-id="postly"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Postly — Markdown publishing</title><meta name="description" content="A free, open-source static blog engine and Obsidian publishing workflow."><link rel="canonical" href="https://postly.jrtx.site/"><script>(function(){var t;try{t=localStorage.getItem('postly-theme')}catch(e){}document.documentElement.dataset.theme=t==='dark'||t==='light'?t:matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'})()</script><link rel="stylesheet" href="family.css"><script defer src="family.js"></script></head><body>
+<html lang="zh-CN" data-kit-id="postly"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Postly — Markdown publishing</title><meta name="description" content="A free, open-source static blog engine and Obsidian publishing workflow."><link rel="canonical" href="https://postly.jrtx.site/"><script>(function(){var t;try{t=localStorage.getItem('postly-theme')}catch(e){}document.documentElement.dataset.theme=t==='dark'||t==='light'?t:matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'})()</script><link rel="stylesheet" href="family.css">
+<style>
+    .postly-hero { padding-block: clamp(48px, 7vw, 88px) 32px; }
+    .postly-hero .kit-btn-row { margin-top: 24px; }
+    .postly-start { padding-block: 32px 64px; scroll-margin-top: 72px; }
+    .postly-start .kit-grid { margin-top: 24px; }
+    .postly-start .kit-card a { color: var(--kit-accent-strong); text-decoration: underline; text-underline-offset: .2em; }
+    .postly-card-links { display: flex; flex-wrap: wrap; gap: 0 20px; margin-top: 12px; }
+    .postly-card-links a { display: inline-flex; align-items: center; min-height: 44px; }
+    .postly-start pre { margin: 8px 0 0; }
+</style><script defer src="family.js"></script></head><body>
 <header class="kit-nav">
         <div class="kit-container kit-nav-inner">
             <a class="kit-brand" href="/">
@@ -7,8 +17,6 @@
                 <span data-i18n="nav.brand">Postly</span>
             </a>
             <nav class="kit-nav-links">
-                
-                
                 <a href="#start" data-i18n="nav.start">开始使用</a>
                 <a href="https://github.com/turlamai/postly" >GitHub</a>
             </nav>
@@ -30,6 +38,83 @@
             </div>
         </div>
     </header>
-<main><section class="kit-hero"><div class="kit-container"><h1 data-i18n="hero.h1">本地写作，发布到自己的网站。</h1><p class="kit-lead" data-i18n="hero.lead">将 Markdown 或 Obsidian 笔记构建为静态博客。保留原始文件，主动选择公开内容。</p><div class="kit-btn-row"><a class="kit-btn kit-btn--primary" href="#start" data-i18n="nav.start">开始使用</a><a class="kit-btn kit-btn--secondary" href="https://github.com/turlamai/postly">GitHub</a></div><p class="kit-hero-meta" data-i18n="hero.badge">免费开源 · 开发预览</p></div></section>
-<section class="kit-section" id="start"><div class="kit-container"><h2 class="kit-h2" data-i18n="start.title">选择你的发布方式</h2><p class="kit-lead" data-i18n="start.body">通过 GitHub 仓库管理公开文章，使用 Postly 构建静态 HTML。Obsidian 插件可同步独立图片嵌入，并撤回已发布的文章。</p><div class="kit-grid kit-grid--2"><div class="kit-card"><h3 data-i18n="start.cli">Racket CLI</h3><pre><code>raco postly build ./site</code></pre><a href="https://github.com/turlamai/postly#readme" data-i18n="start.install">安装指南</a></div><div class="kit-card"><h3 data-i18n="start.plugin">Obsidian 插件</h3><a href="https://github.com/turlamai/obsidian-postly#readme">Obsidian Postly · README</a></div></div></div></section></main>
-<footer class="kit-footer"><div class="kit-container"><a href="https://jrtx.site/" data-i18n="footer.portal">全部产品</a> · <a href="https://github.com/turlamai/postly/blob/main/LICENSE">MIT</a></div></footer><script type="application/json" id="kit-i18n">{"zh":{"nav.brand":"Postly","nav.start":"开始使用","hero.h1":"本地写作，发布到自己的网站。","hero.lead":"将 Markdown 或 Obsidian 笔记构建为静态博客。保留原始文件，主动选择公开内容。","hero.badge":"免费开源 · 开发预览","start.title":"选择你的发布方式","start.cli":"Racket CLI","start.install":"安装指南","start.plugin":"Obsidian 插件","start.body":"通过 GitHub 仓库管理公开文章，使用 Postly 构建静态 HTML。Obsidian 插件可同步独立图片嵌入，并撤回已发布的文章。","footer.portal":"全部产品"},"en":{"nav.brand":"Postly","nav.start":"Get started","hero.h1":"Write locally. Publish to your own site.","hero.lead":"Build a static blog from Markdown or Obsidian notes. Keep your source files and choose what to publish.","hero.badge":"Free and open source · Development preview","start.title":"Choose your publishing workflow","start.cli":"Racket CLI","start.install":"Installation guide","start.plugin":"Obsidian plugin","start.body":"Manage public articles in a GitHub repository and build static HTML with Postly. The Obsidian plugin can sync standalone image embeds and withdraw published articles.","footer.portal":"All products"}}</script></body></html>
+<main>
+    <section class="kit-hero postly-hero">
+        <div class="kit-container">
+            <h1 data-i18n="hero.h1">本地写作，发布到自己的网站。</h1>
+            <p class="kit-lead" data-i18n="hero.lead">将 Markdown 或 Obsidian 笔记构建为静态博客。保留原始文件，主动选择公开内容。</p>
+            <div class="kit-btn-row">
+                <a class="kit-btn kit-btn--primary" href="#start" data-i18n="nav.start">开始使用</a>
+                <a class="kit-btn kit-btn--secondary" href="demo/" data-i18n="hero.demo">查看示例博客</a>
+            </div>
+            <p class="kit-hero-meta" data-i18n="hero.badge">免费开源 · 开发预览</p>
+        </div>
+    </section>
+    <section class="kit-section postly-start" id="start">
+        <div class="kit-container">
+            <h2 class="kit-h2" data-i18n="start.title">选择你的发布方式</h2>
+            <div class="kit-grid kit-grid--2">
+                <div class="kit-card">
+                    <h3 data-i18n="start.cli">Racket CLI</h3>
+                    <p data-i18n="start.cli.body">在本机从 Markdown 生成 HTML 和 RSS，并一同输出图片。先装好 Racket 和 Postly，再对自己的站点目录运行命令。</p>
+                    <div class="postly-card-links">
+                        <a href="https://github.com/turlamai/postly/blob/main/README.zh-CN.md#安装和运行"
+                           data-en-href="https://github.com/turlamai/postly#install-and-run"
+                           data-zh-href="https://github.com/turlamai/postly/blob/main/README.zh-CN.md#安装和运行"
+                           data-i18n="start.install">CLI 安装指南</a>
+                    </div>
+                    <pre><code>raco postly build ./site --out ./public</code></pre>
+                </div>
+                <div class="kit-card">
+                    <h3 data-i18n="start.plugin">Obsidian 插件</h3>
+                    <p data-i18n="start.plugin.body">把选中的笔记和独立嵌入图片提交到 GitHub 内容分支。在 Obsidian 里可以更新或撤回文章。</p>
+                    <div class="postly-card-links">
+                        <a href="https://github.com/turlamai/obsidian-postly/releases/tag/0.1.0" data-i18n="start.download">下载插件</a>
+                        <a href="https://github.com/turlamai/obsidian-postly/blob/main/README.zh-CN.md#安装"
+                           data-en-href="https://github.com/turlamai/obsidian-postly#install"
+                           data-zh-href="https://github.com/turlamai/obsidian-postly/blob/main/README.zh-CN.md#安装"
+                           data-i18n="start.configure">安装与配置</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+<footer class="kit-footer"><div class="kit-container"><a href="https://jrtx.site/" data-i18n="footer.portal">全部产品</a> · <a href="https://github.com/turlamai/postly/blob/main/LICENSE">MIT</a></div></footer><script type="application/json" id="kit-i18n">
+{
+  "zh": {
+    "nav.brand": "Postly",
+    "nav.start": "开始使用",
+    "hero.h1": "本地写作，发布到自己的网站。",
+    "hero.lead": "将 Markdown 或 Obsidian 笔记构建为静态博客。保留原始文件，主动选择公开内容。",
+    "hero.badge": "免费开源 · 开发预览",
+    "start.title": "选择你的发布方式",
+    "start.cli": "Racket CLI",
+    "start.install": "CLI 安装指南",
+    "start.plugin": "Obsidian 插件",
+    "footer.portal": "全部产品",
+    "hero.demo": "查看示例博客",
+    "start.cli.body": "在本机从 Markdown 生成 HTML 和 RSS，并一同输出图片。先装好 Racket 和 Postly，再对自己的站点目录运行命令。",
+    "start.plugin.body": "把选中的笔记和独立嵌入图片提交到 GitHub 内容分支。在 Obsidian 里可以更新或撤回文章。",
+    "start.download": "下载插件",
+    "start.configure": "安装与配置"
+  },
+  "en": {
+    "nav.brand": "Postly",
+    "nav.start": "Get started",
+    "hero.h1": "Write locally. Publish to your own site.",
+    "hero.lead": "Build a static blog from Markdown or Obsidian notes. Keep your source files and choose what to publish.",
+    "hero.badge": "Free and open source · Development preview",
+    "start.title": "Choose your publishing workflow",
+    "start.cli": "Racket CLI",
+    "start.install": "CLI installation guide",
+    "start.plugin": "Obsidian plugin",
+    "footer.portal": "All products",
+    "hero.demo": "View example blog",
+    "start.cli.body": "Build HTML and RSS from Markdown on your machine, with your images alongside. Install Racket and Postly, then run the command on your site directory.",
+    "start.plugin.body": "Send selected notes and standalone image embeds to a GitHub content branch. Update or withdraw articles from inside Obsidian.",
+    "start.download": "Download the plugin",
+    "start.configure": "Install and configure"
+  }
+}
+</script></body></html>
