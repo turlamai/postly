@@ -6,10 +6,11 @@ Postly 将 Markdown 或 Obsidian 笔记构建为静态博客。CLI 负责构建�
 
 ## 安装和运行
 
-安装 Racket，然后从包目录安装 Postly（Markdown 解析器作为依赖自动带入）。
+安装 Racket，然后安装 Markdown 解析器和 Postly。
 
 ```sh
-raco pkg install --auto postly
+raco pkg install --auto --name obsidian https://github.com/turlamai/obsidian.git
+raco pkg install --auto --name postly https://github.com/turlamai/postly.git
 raco postly build ./site --out ./public
 raco postly serve ./site --port 8080
 ```

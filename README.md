@@ -6,11 +6,11 @@ Postly builds a static blog from Markdown or Obsidian notes. Use the CLI to buil
 
 ## Install and run
 
-Install Racket, then install Postly from the catalog (the Markdown parser
-comes in as a dependency):
+Install Racket, then install the Markdown parser and Postly:
 
 ```sh
-raco pkg install --auto postly
+raco pkg install --auto --name obsidian https://github.com/turlamai/obsidian.git
+raco pkg install --auto --name postly https://github.com/turlamai/postly.git
 raco postly build ./site --out ./public
 raco postly serve ./site --port 8080
 ```
