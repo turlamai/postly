@@ -41,33 +41,35 @@
 <main>
     <section class="kit-hero postly-hero">
         <div class="kit-container">
-            <h1 data-i18n="hero.h1">本地写作，发布到自己的网站。</h1>
-            <p class="kit-lead" data-i18n="hero.lead">将 Markdown 或 Obsidian 笔记构建为静态博客。保留原始文件，主动选择公开内容。</p>
+            <h1 data-i18n="hero.h1">写自己的笔记，发布自己的博客。</h1>
+            <p class="kit-lead" data-i18n="hero.lead">从 Markdown 或 Obsidian 笔记生成静态网站，保留原稿，只选择愿意公开的内容。先在本地预览，再由你决定何时部署。</p>
             <div class="kit-btn-row">
                 <a class="kit-btn kit-btn--primary" href="#start" data-i18n="nav.start">开始使用</a>
-                <a class="kit-btn kit-btn--secondary" href="demo/" data-i18n="hero.demo">查看示例博客</a>
+                <a class="kit-btn kit-btn--secondary" href="demo/" data-i18n="hero.demo">看看生成的真实博客</a>
             </div>
-            <p class="kit-hero-meta" data-i18n="hero.badge">免费开源 · 开发预览</p>
+            <p class="kit-hero-meta" data-i18n="hero.badge">MIT 开源 · CLI 开发预览 · 可选 Obsidian 插件</p>
         </div>
     </section>
+    <section class="kit-section kit-section--alt" id="workflow"><div class="kit-container"><div><span class="kit-kicker" data-i18n="workflow.kicker">从原稿到网站</span><h2 class="kit-h2" data-i18n="workflow.title">先预览，再发布。</h2><p class="kit-lead" data-i18n="workflow.lead">文章与页面仍是普通 Markdown 文件；生成物可以放在静态网站托管服务上，不需要运行 Postly 服务端。</p></div><div class="kit-grid kit-grid--3"><article class="kit-card"><h3 data-i18n="workflow.input">输入</h3><p data-i18n="workflow.input.body">Markdown 文章、页面与主动选取的图片。</p></article><article class="kit-card"><h3 data-i18n="workflow.output">输出</h3><p data-i18n="workflow.output.body">HTML、CSS、RSS、sitemap；部署前检查公开内容。</p></article><article class="kit-card"><h3 data-i18n="workflow.remove">撤回</h3><p data-i18n="workflow.remove.body">重新构建到空目录并替换发布产物，避免旧页面残留。</p></article></div></div></section>
     <section class="kit-section postly-start" id="start">
         <div class="kit-container">
-            <h2 class="kit-h2" data-i18n="start.title">选择你的发布方式</h2>
+            <h2 class="kit-h2" data-i18n="start.title">两条路径，同一个静态网站。</h2>
             <div class="kit-grid kit-grid--2">
                 <div class="kit-card">
                     <h3 data-i18n="start.cli">Racket CLI</h3>
-                    <p data-i18n="start.cli.body">在本机从 Markdown 生成 HTML 和 RSS，并一同输出图片。先装好 Racket 和 Postly，再对自己的站点目录运行命令。</p>
+                    <p data-i18n="start.cli.body">安装 Racket、obsidian 解析库与 Postly，再从站点目录生成 HTML、CSS、RSS 和 sitemap；用本地服务预览。</p>
                     <div class="postly-card-links">
                         <a href="https://github.com/turlamai/postly/blob/main/README.zh-CN.md#安装和运行"
                            data-en-href="https://github.com/turlamai/postly#install-and-run"
                            data-zh-href="https://github.com/turlamai/postly/blob/main/README.zh-CN.md#安装和运行"
                            data-i18n="start.install">CLI 安装指南</a>
                     </div>
-                    <pre><code>raco postly build ./site --out ./public</code></pre>
+                    <pre><code>raco postly build ./site --out ./public
+raco postly serve ./site --port 8080</code></pre>
                 </div>
                 <div class="kit-card">
                     <h3 data-i18n="start.plugin">Obsidian 插件</h3>
-                    <p data-i18n="start.plugin.body">把选中的笔记和独立嵌入图片提交到 GitHub 内容分支。在 Obsidian 里可以更新或撤回文章。</p>
+                    <p data-i18n="start.plugin.body">将选定的笔记及图片提交到 GitHub 内容分支。更新或撤回后，仍需重新构建和部署；Git 历史或第三方缓存可能保留已发布内容。</p>
                     <div class="postly-card-links">
                         <a href="https://github.com/turlamai/obsidian-postly/releases/tag/0.1.0" data-i18n="start.download">下载插件</a>
                         <a href="https://github.com/turlamai/obsidian-postly/blob/main/README.zh-CN.md#安装"
@@ -80,41 +82,57 @@
         </div>
     </section>
 </main>
-<footer class="kit-footer"><div class="kit-container"><a href="https://jrtx.site/" data-i18n="footer.portal">全部产品</a> · <a href="https://github.com/turlamai/postly/blob/main/LICENSE">MIT</a></div></footer><script type="application/json" id="kit-i18n">
-{
+<footer class="kit-footer"><div class="kit-container"><a href="https://jrtx.site/" data-i18n="footer.portal">全部产品</a> · <a href="https://github.com/turlamai/postly/blob/main/LICENSE">MIT</a></div></footer><script type="application/json" id="kit-i18n">{
   "zh": {
     "nav.brand": "Postly",
     "nav.start": "开始使用",
-    "hero.h1": "本地写作，发布到自己的网站。",
-    "hero.lead": "将 Markdown 或 Obsidian 笔记构建为静态博客。保留原始文件，主动选择公开内容。",
-    "hero.badge": "免费开源 · 开发预览",
-    "start.title": "选择你的发布方式",
+    "hero.h1": "写自己的笔记，发布自己的博客。",
+    "hero.lead": "从 Markdown 或 Obsidian 笔记生成静态网站，保留原稿，只选择愿意公开的内容。先在本地预览，再由你决定何时部署。",
+    "hero.badge": "MIT 开源 · CLI 开发预览 · 可选 Obsidian 插件",
+    "start.title": "两条路径，同一个静态网站。",
     "start.cli": "Racket CLI",
     "start.install": "CLI 安装指南",
     "start.plugin": "Obsidian 插件",
     "footer.portal": "全部产品",
-    "hero.demo": "查看示例博客",
-    "start.cli.body": "在本机从 Markdown 生成 HTML 和 RSS，并一同输出图片。先装好 Racket 和 Postly，再对自己的站点目录运行命令。",
-    "start.plugin.body": "把选中的笔记和独立嵌入图片提交到 GitHub 内容分支。在 Obsidian 里可以更新或撤回文章。",
+    "hero.demo": "看看生成的真实博客",
+    "start.cli.body": "安装 Racket、obsidian 解析库与 Postly，再从站点目录生成 HTML、CSS、RSS 和 sitemap；用本地服务预览。",
+    "start.plugin.body": "将选定的笔记及图片提交到 GitHub 内容分支。更新或撤回后，仍需重新构建和部署；Git 历史或第三方缓存可能保留已发布内容。",
     "start.download": "下载插件",
-    "start.configure": "安装与配置"
+    "start.configure": "安装与配置",
+    "workflow.kicker": "从原稿到网站",
+    "workflow.title": "先预览，再发布。",
+    "workflow.lead": "文章与页面仍是普通 Markdown 文件；生成物可以放在静态网站托管服务上，不需要运行 Postly 服务端。",
+    "workflow.input": "输入",
+    "workflow.input.body": "Markdown 文章、页面与主动选取的图片。",
+    "workflow.output": "输出",
+    "workflow.output.body": "HTML、CSS、RSS、sitemap；部署前检查公开内容。",
+    "workflow.remove": "撤回",
+    "workflow.remove.body": "重新构建到空目录并替换发布产物，避免旧页面残留。"
   },
   "en": {
     "nav.brand": "Postly",
     "nav.start": "Get started",
-    "hero.h1": "Write locally. Publish to your own site.",
-    "hero.lead": "Build a static blog from Markdown or Obsidian notes. Keep your source files and choose what to publish.",
-    "hero.badge": "Free and open source · Development preview",
-    "start.title": "Choose your publishing workflow",
+    "hero.h1": "Write your notes. Publish your own blog.",
+    "hero.lead": "Build a static site from Markdown or Obsidian notes, keep the originals and choose what becomes public. Preview locally, then decide when to deploy.",
+    "hero.badge": "MIT open source · CLI development preview · Optional Obsidian plugin",
+    "start.title": "Two workflows, one static site.",
     "start.cli": "Racket CLI",
     "start.install": "CLI installation guide",
     "start.plugin": "Obsidian plugin",
     "footer.portal": "All products",
-    "hero.demo": "View example blog",
-    "start.cli.body": "Build HTML and RSS from Markdown on your machine, with your images alongside. Install Racket and Postly, then run the command on your site directory.",
-    "start.plugin.body": "Send selected notes and standalone image embeds to a GitHub content branch. Update or withdraw articles from inside Obsidian.",
+    "hero.demo": "See the generated example blog",
+    "start.cli.body": "Install Racket, the obsidian parser and Postly, then generate HTML, CSS, RSS and a sitemap from your site directory and preview locally.",
+    "start.plugin.body": "Send selected notes and images to a GitHub content branch. Updates and withdrawals still require rebuilding and deployment; Git history or third-party caches may retain published content.",
     "start.download": "Download the plugin",
-    "start.configure": "Install and configure"
+    "start.configure": "Install and configure",
+    "workflow.kicker": "From source to site",
+    "workflow.title": "Preview before publishing.",
+    "workflow.lead": "Articles and pages remain ordinary Markdown files. Deploy the generated output to static hosting without running a Postly server.",
+    "workflow.input": "Input",
+    "workflow.input.body": "Markdown articles, pages and explicitly selected images.",
+    "workflow.output": "Output",
+    "workflow.output.body": "HTML, CSS, RSS and sitemap; review public content before deployment.",
+    "workflow.remove": "Withdrawal",
+    "workflow.remove.body": "Rebuild into a fresh directory and replace the published output to avoid stale pages."
   }
-}
-</script></body></html>
+}</script></body></html>
