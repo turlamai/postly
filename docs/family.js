@@ -1,3 +1,4 @@
+/* site-kit v1.1.0 — generated from github.com/turlamai/site-kit; do not edit per-site. */
 /* ============================================================
    site-kit family.js — shared engine for jrtx.site family sites
    Single source of truth: github.com/turlamai/site-kit
